@@ -50,5 +50,13 @@
   {
     "name": "LinkedIn",
     "url": "https://linkedin.com"
+  },
+  {
+    "name": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai"
+  },
+  {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co"
   }
 ]
